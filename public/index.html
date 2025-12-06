@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>FinTech Advertisement - Register</title>
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: Arial;
+        }
+        
+        body {
+            background: linear-gradient(to right, #182848, #4b6cb7);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            color: white;
+        }
+        
+        .container {
+            background: white;
+            color: #222;
+            width: 350px;
+            padding: 30px;
+            border-radius: 12px;
+            text-align: center;
+            box-shadow: 0 0 20px rgba(0, 0, 0, .3);
+        }
+        
+        .btn {
+            width: 100%;
+            padding: 10px;
+            margin-top: 12px;
+            border: none;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+        }
+        
+        .facebook {
+            background: #1877F2;
+            color: white;
+        }
+        
+        .tiktok {
+            background: black;
+            color: white;
+        }
+        
+        .btn:hover {
+            opacity: 0.85;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h2>FINTECH ADVERTISEMENT</h2>
+        <p>Register through any platform</p>
+
+        <button class="btn facebook" onclick="redirectRegister('Facebook')">Continue with Facebook</button>
+        <button class="btn tiktok" onclick="redirectRegister('TikTok')">Continue with TikTok</button>
+    </div>
+
+    <script>
+        function redirectRegister(platform) {
+            window.location.href = "register.html?by=" + platform;
+        }
+    </script>
+
+</body>
+
+</html>
